@@ -1,0 +1,8 @@
+/data/
+
+.Rhistory
+.RData
+.Rproj.user
+.Renviron
+
+Thumbs.db
