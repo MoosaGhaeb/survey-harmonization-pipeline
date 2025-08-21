@@ -79,6 +79,9 @@ SurveyHarmonization/
 * Download the raw data files as specified in the [Data Sources](#data-sources) section and place them in the `/data/raw/` directory.
 * Create a PostgreSQL database named `survey_harmonization`.
 * Execute the `sql/create_table.sql` script to create the `harmonized_survey_data` table.
+    ```SQL
+    psql -d survey_harmonization -U [USERNAME] -f .\sql\create_table.sql
+    ```
 * Create a `.Renviron` file in the project root and add your database password: `DB_PASSWORD="your_password"`.
 * Open the `SurveyHarmonization.Rproj` file in RStudio to set the correct working directory.
 
